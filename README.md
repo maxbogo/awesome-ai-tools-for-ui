@@ -84,6 +84,8 @@ Know a cool tool that's not listed? [Create a PR](../../pulls) or [message me on
 - [Curio](https://designbycurio.com/?utm_source=awesome-ai-tools-for-ui) - Library of 1,000+ real design styles (Bauhaus, Memphis, brand and cultural traditions) as DESIGN.md token specs; hand one to Claude Code, Cursor or ChatGPT via a share link or MCP.
 
 
+- [Liorui](https://blue.cncyz.com/en/products/liorui?utm_source=awesome-ai-tools-for-ui) - Local-first desktop app that turns a prompt or screenshot into an editable React / Next.js project bound to your own design tokens; free, macOS / Windows / Linux.
+
 ## MCP Servers & Plugins
 
 > Model Context Protocol servers and plugins that add UI research and design workflows to AI editors.
