@@ -114,6 +114,7 @@ Know a cool tool that's not listed? [Create a PR](../../pulls) or [message me on
 - [Logosystem](https://logosystem.co/?utm_source=awesome-ai-tools-for-ui) - Curated logo inspiration gallery with 1,200+ static and animated logos.
 - [Ditther](https://www.ditther.com/?utm_source=awesome-ai-tools-for-ui) - Free browser tool for dither, halftone, ASCII, pixel, and video effects.
 - [Book of Shapes](https://bookofshapes.com/?tag=flow&utm_source=awesome-ai-tools-for-ui) - Collection of minimal, generative, and customizable SVG patterns.
+- [Design Context](https://neocortexai.in/design-context?utm_source=awesome-ai-tools-for-ui) - Chrome extension that extracts DESIGN.md specs, color tokens, typography, and Tailwind v4 variables from any live website for AI coding agents.
 
 ## Resources
 
