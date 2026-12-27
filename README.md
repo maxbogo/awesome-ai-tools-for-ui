@@ -65,6 +65,7 @@ Know a cool tool that's not listed? [Create a PR](../../pulls) or [message me on
 - [Material Design 3 Skill](https://github.com/hamen/material-3-skill?utm_source=awesome-ai-tools-for-ui) - Portable Material Design 3 skill covering tokens, theming, 30+ components, responsive layout, and MD3 audits.
 - [Scandinavian Design Skill](https://github.com/ericzakariasson/scandinavian-design?utm_source=awesome-ai-tools-for-ui) - Cursor skill for applying a restrained Scandinavian visual system with monochrome color, sans-serif type, spacing, and product imagery.
 - [Web Animation Skills](https://github.com/iart-ai/web-animation-skills?utm_source=awesome-ai-tools-for-ui) - Nine skills for UI motion: GSAP, SVG, Lottie, micro-interactions, page transitions, and accessible 60fps animation.
+- [iOS Design Skills](https://github.com/sapientaste/ios-design-skills?utm_source=awesome-ai-tools-for-ui) - Two skills for iPhone apps: one measures 11 signs of an AI-made screen in the Simulator, one adds 24 animations for SwiftUI and React Native.
 
 ## Apps
 
