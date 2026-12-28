@@ -16,7 +16,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tool Count](https://img.shields.io/badge/Tool%20count-67-10b981?style=classic)
+![Tool Count](https://img.shields.io/badge/Tool%20count-68-10b981?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/maxbogo/awesome-ai-tools-for-ui?label=Last%20update&style=classic)](https://github.com/maxbogo/awesome-ai-tools-for-ui)
 
 </div>
@@ -127,3 +127,4 @@ Know a cool tool that's not listed? [Create a PR](../../pulls) or [message me on
 - [aiux.courses](https://aiux.courses?utm_source=awesome-ai-tools-for-ui) - Independently curated AI UX sources and courses for working designers (patterns, papers, people, paid paths).
 - [Delightful frontend](https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4) - Practical techniques for steering AI toward polished frontend designs.
 - [Vibe Coding UI Specification](https://horizonx.so/resources/vibe-coding-ui-specification?utm_source=awesome-ai-tools-for-ui) - UI spec for AI-assisted projects, covering tokens, component states, accessibility, and responsive design.
+- [DSH Explore](https://dshapp.ai/?lang=en&utm_source=awesome-ai-tools-for-ui) - Gallery of interactive AI projects for studying gestures, transitions, and 3D navigation in a browser.
