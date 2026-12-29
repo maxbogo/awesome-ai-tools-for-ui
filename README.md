@@ -16,7 +16,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tool Count](https://img.shields.io/badge/Tool%20count-67-10b981?style=classic)
+![Tool Count](https://img.shields.io/badge/Tool%20count-68-10b981?style=classic)
 [![Last Update](https://img.shields.io/github/last-commit/maxbogo/awesome-ai-tools-for-ui?label=Last%20update&style=classic)](https://github.com/maxbogo/awesome-ai-tools-for-ui)
 
 </div>
@@ -97,6 +97,7 @@ Know a cool tool that's not listed? [Create a PR](../../pulls) or [message me on
 - [AI Canvas](https://aicanvas.me/mcp?utm_source=awesome-ai-tools-for-ui) - MCP server that lets AI editors search an open-source (MIT) registry of animated React components, blocks and design systems and return their shadcn CLI install commands.
 - [UI Verify](https://uiverify.ai/?utm_source=awesome-ai-tools-for-ui) - MCP server and skills that let Claude Code, Cursor and Codex see every UI change they make as a before-and-after screenshot diff, using your existing Storybook, Playwright or Vitest tests.
 - [Mobbin](https://github.com/mobbin/skills?utm_source=awesome-ai-tools-for-ui) - Plugin and MCP server for searching real app screens, user flows, and website sections as UI design references.
+- [AstraDesk](https://github.com/Moresyl/AstraDesk?utm_source=awesome-ai-tools-for-ui) - MCP server that pairs a screenshot of a Windows app with its accessible control names, states, and bounds in a separate desktop session.
 
 ## Design Tools
 
